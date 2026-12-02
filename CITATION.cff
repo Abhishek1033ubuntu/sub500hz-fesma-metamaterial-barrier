@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this proof-of-concept simulation study, please cite it as below."
+title: "Sub-500 Hz Broadband Acoustic & Vibration Mitigation via Multi-Alloy Fe-SMA Flexures and Graded High-Z Core-Shells"
+version: 1.0.0
+date-released: 2026-12-03
+authors:
+  - family-names: Singh
+    given-names: Abhishek
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+repository-code: "https://github.com/Abhishek1033ubuntu/sub500hz-fesma-metamaterial-barrier"
+abstract: "Proof-of-concept simulation and systems architecture study evaluating passive multi-alloy Fe-SMA micro-boundary flexures, graded sintered Tungsten Carbide core-shell metamaterials, and a felt-damped 20 mm double-wall cavity for sub-500 Hz acoustic and vibration mitigation under a 15% added-mass cap, developed with Google Gemini AI Support Collaboration."
