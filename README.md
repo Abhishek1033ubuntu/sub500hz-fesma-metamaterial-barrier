@@ -1,5 +1,15 @@
 # Sub-500 Hz Broadband Acoustic & Vibration Mitigation via Multi-Alloy Fe-SMA Flexures and Graded High-Z Core-Shells
 
+[![Status](https://img.shields.io/badge/Status-Proof%20of%20Concept%20(POC)-teal.svg)](#) 
+[![Release](https://img.shields.io/badge/Release-v1.0.0-blue.svg)](https://github.com/Abhishek1033ubuntu/sub500hz-fesma-metamaterial-barrier/releases) 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/Abhishek1033ubuntu/sub500hz-fesma-metamaterial-barrier/blob/main/LICENSE) 
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39.svg)](https://orcid.org/0009-0004-6913-096X) 
+[![Python](https://img.shields.io/badge/Python-3.10%2B%20%7C%20NumPy%20%7C%20SciPy-3776AB.svg)](https://github.com/Abhishek1033ubuntu/sub500hz-fesma-metamaterial-barrier/tree/main/src) 
+[![CAD](https://img.shields.io/badge/3D%20CAD-OpenSCAD-orange.svg)](https://github.com/Abhishek1033ubuntu/sub500hz-fesma-metamaterial-barrier/tree/main/cad) 
+[![Domain](https://img.shields.io/badge/Acoustics-Sub--500%20Hz%20Metamaterials-purple.svg)](#) 
+[![AI Collaboration](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini-4285F4.svg)](#) 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24759259-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24759259)  
+
 **Classification:** Research Proof-of-Concept (POC) Simulation & Systems Architecture Study  
 **Author:** Abhishek Singh  
 **ORCID:** https://orcid.org/0009-0004-6913-096X  
