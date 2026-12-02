@@ -11,7 +11,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24759259-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24759259)  
 
 **Classification:** Research Proof-of-Concept (POC) Simulation & Systems Architecture Study  
-**Author:** Abhishek Singh  
+**Author:** Abhishek Singh | UIDAI: 9414 9122 9013 
 **ORCID:** https://orcid.org/0009-0004-6913-096X  
 **GitHub:** https://github.com/Abhishek1033ubuntu  
 **AI Collaborative Support:** Google Gemini AI Support Collaboration  
