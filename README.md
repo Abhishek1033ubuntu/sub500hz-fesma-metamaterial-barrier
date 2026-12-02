@@ -111,3 +111,13 @@ This proof-of-concept model builds upon established international research in lo
 ## Attribution & Collaboration
 
 Copyright (c) 2026 Abhishek Singh. Developed as an independent research proof-of-concept simulation study with Google Gemini AI Support Collaboration.
+
+---
+
+## ⚡ Support
+
+| Platform | Link |
+| :--- | :--- |
+| **PayPal** | [![PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?logo=paypal)](https://www.paypal.me/Abhishek1033ubuntu) |
+| **GitHub Sponsors** | [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa.svg?logo=github)](https://github.com/sponsors/Abhishek1033ubuntu) |
+
