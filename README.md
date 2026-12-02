@@ -64,6 +64,15 @@ Evaluated cyclic bending stress on the Fe-SMA flexures and shear strain on the W
   * Stage 5 (413.7 Hz): core diameter 3.63 mm, shell thickness 0.75 mm, outer diameter 5.13 mm.
 
 ---
+## Departure from Classical Mass-Law Scaling
+
+The classical acoustic mass-density law describes an idealized, homogeneous, limp partition where sound transmission loss follows a 6 dB-per-octave trend governed solely by surface mass density and frequency. Because this proof-of-concept barrier introduces internal local resonances (graded Tungsten Carbide core-shells), multi-alloy Fe-SMA boundary damping, and a felt-damped 20 mm double-wall cavity rather than relying on added panel thickness alone, its acoustic response departs from the single-wall mass-law curve across specific sub-500 Hz bands:
+
+* **Single-Wall Regime (Stage 3, 5.52 kg/m^2):** Exceeds the classical normal-incidence mass law above approximately 165 Hz, reaching 35.80 dB at 500 Hz (+9.89 dB above the mass-law reference at that frequency) and eliminating the 195 Hz rubber resonance dip.
+* **Felt-Damped Double-Wall Regime (Stage 5, 6.92 kg/m^2 combined):** Reaches 36.08 dB at 500 Hz at Beginning of Life (20 C, 10^3 cycles) and 36.76 dB at End of Life (120 C, 10^9 cycles), compared to 28.37 dB for the classical mass-law baseline at 500 Hz, with under 0.75 dB drift across the simulated lifecycle.
+* **Low-Frequency Boundary Trade-Off (< 80 to 100 Hz):** Softened mount compliance lowers structure-borne resonance amplification and shifts the 0 dB mechanical isolation crossover to 79.5 Hz, while low-frequency airborne isolation relies on cavity/liner coupling rather than heavy monolithic wall mass.
+
+---
 
 ## International Literature & External Context
 
@@ -80,12 +89,12 @@ This proof-of-concept model builds upon established international research in lo
 * `README.md` — Study summary, five-stage methodology, results, and hardware specifications.
 * `CITATION.cff` — Citation metadata for Abhishek Singh and Google Gemini AI collaborative support.
 * `References.md` — Intellectual property notice and controlled reference release policy.
-* `sub500hz_trimodal_barrier_sim.py` — Stage 1 comparative benchmark simulation.
-* `option3_stage1_stage2_optimizer.py` — Stage 2 constrained optimization and inverse dimension sizing script.
-* `option3_stage3_acoustic_stl.py` — Stage 3 compact shell audit and one-third octave STL comparison.
-* `option3_stage4_double_wall_cavity.py` — Stage 4 double-wall air cavity transfer-matrix model.
-* `option3_stage5_lifecycle_stress_test.py` — Stage 5 10^9-cycle fatigue, thermal drift, shock, and felt-cavity stress test.
-* `option3_metamaterial_barrier.scad` — Parametric 3D OpenSCAD CAD model of the perimeter gasket and double-wall frame.
+* `src/sub500hz_trimodal_barrier_sim.py` — Stage 1 comparative benchmark simulation.
+* `src/option3_stage1_stage2_optimizer.py` — Stage 2 constrained optimization and inverse dimension sizing script.
+* `src/option3_stage3_acoustic_stl.py` — Stage 3 compact shell audit and one-third octave STL comparison.
+* `src/option3_stage4_double_wall_cavity.py` — Stage 4 double-wall air cavity transfer-matrix model.
+* `src/option3_stage5_lifecycle_stress_test.py` — Stage 5 10^9-cycle fatigue, thermal drift, shock, and felt-cavity stress test.
+* `cad/option3_metamaterial_barrier.scad` — Parametric 3D OpenSCAD CAD model of the perimeter gasket and double-wall frame.
 
 ---
 
